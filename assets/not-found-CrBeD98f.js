@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-D5JlfgVs.js";import{t as n}from"./page-header-CipBXJX0.js";var r=t();function i(){return(0,r.jsx)(n,{title:`Esta página no existe`,description:(0,r.jsxs)(r.Fragment,{children:[`Revisa la dirección o vuelve al `,(0,r.jsx)(e,{to:`/`,className:`underline underline-offset-4`,children:`tablero`}),`.`]})})}export{i as default};
